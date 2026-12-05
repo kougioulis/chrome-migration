@@ -1,14 +1,16 @@
 # Chrome Migration
 
-![Chromium to Chrome](assets/transition.png)
-
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Shell](https://img.shields.io/badge/shell-bash-121011.svg?logo=gnu-bash&logoColor=white)](scripts/migrate-chromium-to-chrome.sh)
 [![Linux](https://img.shields.io/badge/platform-Linux-FCC624.svg?logo=linux&logoColor=black)](#)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+
 
 Painlessly switch from Snap Chromium to Google Chrome on linux, without leaving anything behind.
 
 The script sweeps over your bookmarks, open tabs, history, extensions, saved passwords and logged sessions and passes them over your Chrome installation in one go. Your old Chromium profile gets tucked away safely before anything so no worries on anything being lost.
+
+<img src="assets/transition.png" align="middle" alt="Chromium to Chrome" />
+
 
 ## Under the hood 
 
